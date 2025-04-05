@@ -1,5 +1,7 @@
 A Source is a way for the Build Uploader to retrieve data so it can then be saved elsewhere and uploaded.
 
+The Build Uploader uses reflection to find all classes inheriting from ABuildSource and displays them in a dropdown to be chosen.
+
 ```cs
 using System.Collections.Generic;
 using System.Threading.Tasks;
