@@ -1,6 +1,5 @@
-<a href="https://imgur.com/CSyR6M4"><img src="https://i.imgur.com/CSyR6M4.png" alt="Screenshot-2025-01-03-213527" border="0"></a>
-
 #### Preferences
+<a href="https://imgur.com/CSyR6M4"><img src="https://i.imgur.com/CSyR6M4.png" alt="Screenshot-2025-01-03-213527" border="0"></a>
 - a. Go to `Edit->Preferences->Build Uploader`
   - Steamworks
     - Turn on Enabled
@@ -16,9 +15,8 @@
     - Enter the DevOps API Key
       - This is found in `DevOps->Settings->API Key`
       
-<a href="https://imgur.com/QxMZ09b"><img src="https://imgur.com/QxMZ09b.png" alt="Screenshot-2025-01-03-212949" border="0"></a>
-
 #### Project Settings
+<a href="https://imgur.com/QxMZ09b"><img src="https://imgur.com/QxMZ09b.png" alt="Screenshot-2025-01-03-212949" border="0"></a>
 - b. Go to `Edit->ProjectSettings->Build Uploader`
   - Press `New`
   - Enter the name of your game
