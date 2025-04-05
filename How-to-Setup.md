@@ -1,6 +1,6 @@
 #### Preferences
 <a href="https://imgur.com/CSyR6M4"><img src="https://i.imgur.com/CSyR6M4.png" alt="Screenshot-2025-01-03-213527" border="0"></a>
-- a. Go to `Edit->Preferences->Build Uploader`
+- Go to `Edit->Preferences->Build Uploader`
   - Steamworks
     - Turn on Enabled
     - [Download SteamSDK](https://partner.steamgames.com/downloads/list) and extract it to your computer
@@ -17,7 +17,7 @@
       
 #### Project Settings
 <a href="https://imgur.com/QxMZ09b"><img src="https://imgur.com/QxMZ09b.png" alt="Screenshot-2025-01-03-212949" border="0"></a>
-- b. Go to `Edit->ProjectSettings->Build Uploader`
+- Go to `Edit->ProjectSettings->Build Uploader`
   - Press `New`
   - Enter the name of your game
   - Enter the AppID of your game. (Found in the URL of your games store page. eg: `1141030`)
@@ -27,7 +27,7 @@
   - Add any branches that you need (`none` is also known as default on Steamworks)
 
 #### Setting up Build Configs
-- c. Go to `Window->Build Uploader`
+- Go to `Window->Build Uploader`
   - Go to Upload Tab
   - Press `New` to create a Build Config
   - Choose where your build will come from (AKA: Source)
