@@ -1,17 +1,18 @@
-Destinations are where the files are sent 
+Destinations are where you send your build after the sources have been saved locally and modified using modifiers.
+
 
 ## Destinations
-Specify where you want to upload your build.
-- **Enabled**: When on, this source will not be triggered when making a build.
+Specify where you want to upload your build. All destinations are executed at the same time.
+- **Enabled**: When on, this destination will upload all content of the source files.
 
-### LocalPathDestination
+### LocalPath
 Copy the build to a location on your local pc.
 - **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
 - **Name**: If Zip Content is true, This is the name of the zipped file.
 - **Zip Content**: If true, the content will be zipped into a single file.
 
-### NewGithubReleaseDestination
-Uploads a new release to Github.
+### NewGithubRelease
+Creates a new release on a specific Github repository.
 - **Draft**: If true, the release will not be published but be editable on github.
 - **Owner**: The owner of the repository.
 - **Prerelease**: If true, marks the release as pre-release.
@@ -21,10 +22,10 @@ Uploads a new release to Github.
 - **Target**: Branch name or commit hash to attach to the release. eg: main
 - **ZipContents**: Each file is uploaded individually to Github as a separate download. If true, all files will be sent as a single compressed file instead.
 
-### NoUploadDestination
+### Nowhere
 Does not move the files anywhere. Useful for testing sources and modifiers.
 
-### SteamUploadDestination
+### Steamworks
 Uploads files to Steamworks
 - **App**: Which Steam App to upload to. eg: 1141030
 - **Branch**: Which Branch to upload to. eg: internal-testing

@@ -1,10 +1,11 @@
 Sources are a way for you to choose what you want the Build Uploader to upload.
 
-When a BuildTask executes, it will gather all the content from the Sources and copy them to a temporary location. (Unity's persistent data path)
+When a BuildTask executes, it will gather all the content from the Sources and copy them to a temporary location. (ie: Unity's persistent data path)
 
 
 ## Sources
-- **Enabled**: When toggled, this source will not be triggered when making a build.
+Specify what data you want to include in your upload. All Sources are executed at the same time then copied to the cached folder 1 by 1.
+- **Enabled**: When on, this source will gather the content from a source and get it ready to be uploaded
 - **Export Path**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
 
 ### FileSource
@@ -27,7 +28,7 @@ Specify a url to download content from.
 - **Headers**: The headers to send with the request.eg:
   - accept = text/html
   - accept-language = en-US,en;q=0.9
-- **Method**: The method to use when downloading the file. eg: GET/POST
+- **Method**: The method to use when downloading the file.
   - GET
   - POST
   - PUT
