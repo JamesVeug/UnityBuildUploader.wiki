@@ -20,7 +20,7 @@ Compresses a file or directory into a smaller file. eg: .zip a directory
 Exclude/delete files from the build by specifying a regex pattern.
 - **Regexes**: A list of regex to select which files/folders that will be excluded/deleted before being uploaded.
 
-### Exclude Folders By Regex
+### Exclude Folders
 Exclude/delete folders from the build by specifying a regex pattern.
 - **Regexes**: A list of regex to select which files/folders that will be excluded/deleted before being uploaded.
 
