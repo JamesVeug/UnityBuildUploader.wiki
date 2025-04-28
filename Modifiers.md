@@ -16,11 +16,19 @@ Compresses a file or directory into a smaller file. eg: .zip a directory
 - **Remove Old files**: If true, the original file or directory will be deleted after compression.
 - **Target Path**: The path to the file or directory in the cached directory to compress. If empty, the entire build will be compressed.
 
+### Decompress
+Decompresses a file and extract the files. eg: unzip a .zip file
+- **Decompression Type**: Which format the file is compressed as.
+  - Zip
+- **File Path**: The path to the compressed file. eg: Last Message 64-bit_Data/StreamingAssets/data.zip
+- **Remove Old file**: If true, the compressed file will be deleted after completion.
+- **Target Path**: The path where the decompress files will go. If empty, the files will go to the root folder.
+
 ### Exclude Files
 Exclude/delete files from the build by specifying a regex pattern.
 - **Regexes**: A list of regex to select which files/folders that will be excluded/deleted before being uploaded.
 
-### Exclude Folders By Regex
+### Exclude Folders
 Exclude/delete folders from the build by specifying a regex pattern.
 - **Regexes**: A list of regex to select which files/folders that will be excluded/deleted before being uploaded.
 

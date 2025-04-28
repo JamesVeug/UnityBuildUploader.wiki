@@ -12,7 +12,7 @@ Copy the build to a location on your local pc.
 - **Zip Content**: If true, the content will be zipped into a single file.
 
 ### NewGithubRelease
-Creates a new release on a specific Github repository.
+Create a new release on a specific Github repository.
 - **Draft**: If true, the release will not be published but be editable on github.
 - **Owner**: The owner of the repository.
 - **Prerelease**: If true, marks the release as pre-release.
