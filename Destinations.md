@@ -3,9 +3,9 @@ Destinations are where you send your build after the sources have been saved loc
 
 ## Destinations
 Specify where you want to upload your build. All destinations are executed at the same time.
-- **Enabled**: When on, this destination will upload all content of the source files.
+  - **Enabled**: When on, this destination will upload all content of the source files.
 
-### LocalPath
+### LocalPathDestination
 Copy the build to a location on your local pc.
 - **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
 - **Name**: If Zip Content is true, This is the name of the zipped file.
@@ -22,7 +22,7 @@ Create a new release on a specific Github repository.
 - **Target**: Branch name or commit hash to attach to the release. eg: main
 - **ZipContents**: Each file is uploaded individually to Github as a separate download. If true, all files will be sent as a single compressed file instead.
 
-### Nowhere
+### NowhereDestination
 Does not move the files anywhere. Useful for testing sources and modifiers.
 
 ### Steamworks

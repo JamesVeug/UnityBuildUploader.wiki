@@ -5,8 +5,8 @@ When a BuildTask executes, it will gather all the content from the Sources and c
 
 ## Sources
 Specify what data you want to include in your upload. All Sources are executed at the same time then copied to the cached folder 1 by 1.
-- **Enabled**: When on, this source will gather the content from a source and get it ready to be uploaded
-- **Export Path**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
+  - **Enabled**: When on, this source will gather the content from a source and get it ready to be uploaded
+  - **Export Path**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
 
 ### FileSource
 Choose a File to upload
