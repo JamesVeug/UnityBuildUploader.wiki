@@ -5,6 +5,10 @@ When a BuildTask executes, it will gather all the content from the Sources and c
 
 ## Sources
 Specify what data you want to include in your upload. All Sources are executed at the same time then copied to the cached folder 1 by 1.
+  - **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
+  - Error
+  - Skip
+  - Overwrite
   - **Enabled**: When on, this source will gather the content from a source and get it ready to be uploaded
   - **Export Path**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
 
@@ -38,5 +42,5 @@ Specify a url to download content from.
 ### UnityCloudSource
 Downloads a zipped build from Unity Cloud
 - **Build**: Which Build to download.
-- **Target**: Which Build Target to select a build from off Unity Cloud.
+- **Target**: Which Build Target to select a build from off Unity Cloud. eg: Windows/Mac
 

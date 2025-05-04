@@ -8,6 +8,10 @@ Specify where you want to upload your build. All destinations are executed at th
 ### LocalPathDestination
 Copy the build to a location on your local pc.
 - **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
+- **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
+  - Error
+  - Skip
+  - Overwrite
 - **Name**: If Zip Content is true, This is the name of the zipped file.
 - **Zip Content**: If true, the content will be zipped into a single file.
 
