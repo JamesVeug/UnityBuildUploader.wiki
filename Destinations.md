@@ -5,17 +5,7 @@ Destinations are where you send your build after the sources have been saved loc
 Specify where you want to upload your build. All destinations are executed at the same time.
   - **Enabled**: When on, this destination will upload all content of the source files.
 
-### LocalPathDestination
-Copy the build to a location on your local pc.
-- **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
-- **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
-  - Error
-  - Skip
-  - Overwrite
-- **Name**: If Zip Content is true, This is the name of the zipped file.
-- **Zip Content**: If true, the content will be zipped into a single file.
-
-### NewGithubRelease
+### GithubNewRelease
 Create a new release on a specific Github repository.
 - **Draft**: If true, the release will not be published but be editable on github.
 - **Owner**: The owner of the repository.
@@ -25,6 +15,16 @@ Create a new release on a specific Github repository.
 - **Tag Name**: The tag that is attached to this release. eg: v1.0.0
 - **Target**: Branch name or commit hash to attach to the release. eg: main
 - **ZipContents**: Each file is uploaded individually to Github as a separate download. If true, all files will be sent as a single compressed file instead.
+
+### LocalPathDestination
+Copy the build to a location on your local pc.
+- **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
+- **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
+  - Error
+  - Skip
+  - Overwrite
+- **Name**: If Zip Content is true, This is the name of the zipped file.
+- **Zip Content**: If true, the content will be zipped into a single file.
 
 ### NowhereDestination
 Does not move the files anywhere. Useful for testing sources and modifiers.
