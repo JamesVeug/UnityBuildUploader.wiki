@@ -7,7 +7,9 @@ The Build Uploader originally started as a small tool to download builds from Un
 
 ## How does it work?
 
-<a href="https://imgur.com/3cKv2zs"><img src="https://i.imgur.com/3cKv2zs.png" alt="Upload process" border="0"></a>
+
+
+<a href="https://imgur.com/jRuoUR5"><img src="https://imgur.com/jRuoUR5.png" alt="Upload process" border="0"></a>
 
 When pressing the `Download and Upload all` button the editor starts an async Build Task to begin the upload process.
 
