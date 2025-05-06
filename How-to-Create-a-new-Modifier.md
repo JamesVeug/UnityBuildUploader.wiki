@@ -1,6 +1,8 @@
-A modifier is a step in the build process run after retrieving all sources. Modifiers will change the sources files in a cached directory.
+A modifier is a step in the build process that is run after retrieving all sources. 
+Modifiers will change the files in a cached directory - avoiding changing original files.
 
-The Build Uploader uses reflection to find all classes inheriting ABuildConfigModifer to display them in the games dropdown.
+The Build Uploader uses reflection to find all classes inheriting ABuildConfigModifer to display them in the dropdown.
+BuildModifierAttribute is used to define static data about the modifier such as the the text shown in the dropdown.
 
 ```cs
 using System.Collections.Generic;
