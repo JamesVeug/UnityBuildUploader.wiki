@@ -3,59 +3,62 @@ A modifier is a step in the build process run after retrieving all sources. Modi
 The Build Uploader uses reflection to find all classes inheriting ABuildConfigModifer to display them in the games dropdown.
 
 ```cs
-using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using Wireframe;
 
-namespace Wireframe
+[BuildModifier("Custom Modifier")]
+public class CustomModifier : ABuildConfigModifer
 {
-    internal class ExampleModifier : ABuildConfigModifer
+    public override bool IsSetup(out string reason)
     {
-        public override bool IsSetup(out string reason)
-        {
-            // Check if the modifier is ready to start the build
-            // If not, return false and set the reason as to why eg: "MyService not setup"
-            reason = "";
-            return true;
-        }
+        // Return false to prevent a build from starting if this is incorrectly setup.
+        reason = string.Empty;
+        return true;
+    }
 
-        public override void Initialize(Action onChanged)
-        {
-            // Called when a modifier is created
-            // onChanged is called when the modifier is changed so the UI can be refreshed
-        }
+    public override Task<bool> ModifyBuildAtPath(string cachedDirectory, BuildConfig buildConfig, int buildIndex, BuildTaskReport.StepResult stepResult)
+    {
+        // Custom logic to modify the build at the specified path
+        // For example, you could add custom files or modify them here
 
-        public override async Task<UploadResult> ModifyBuildAtPath(string cachedDirectory, BuildConfig buildConfig, int buildIndex)
-        {
-            // Modify the build at the given path that will always be a directory
-            // Return UploadResult.Success() if successful
-            // Return UploadResult.Failed("Error message") if failed
-            return UploadResult.Success();
-        }
+        // Return true if the modification was successful
+        return Task.FromResult(true);
+    }
 
-        public override bool OnGUI()
+    public override Dictionary<string, object> Serialize()
+    {
+        // Serialize the custom modifier's state to a dictionary
+        var data = new Dictionary<string, object>
         {
-            // Draw the GUI for the modifier
-            // Return true if the GUI was changed and needs to be saved
-            return false;
-        }
+            { "CustomProperty", "CustomValue" } // Example property
+        };
 
-        public override Dictionary<string, object> Serialize()
-        {
-            // Save the modifier data to a save
-            return new Dictionary<string, object>
-            {
-                { "exampleKey", "exampleValue" }
-            };
-        }
+        return data;
+    }
 
-        public override void Deserialize(Dictionary<string, object> data)
+    public override void Deserialize(Dictionary<string, object> data)
+    {
+        // Deserialize the custom modifier's state from a dictionary
+        if (data.TryGetValue("CustomProperty", out var customValue))
         {
-            // Load the modifier data from a save
-            if (data.TryGetValue("exampleKey", out var value))
-            {
-                // Do something with the value
-            }
+            // Use the deserialized value
+            // For example, you could set a property or perform some action based on the value
+        }
+    }
+
+    protected override void OnGUIExpanded(ref bool isDirty)
+    {
+        // Custom GUI logic for the modifier
+        // For example, you could add custom fields or controls here
+
+        // Example of a custom field
+        // EditorGUILayout.TextField("Custom Field", customValue);
+        
+        // Mark as dirty if any changes are made
+        if (isDirty)
+        {
+            // Perform any necessary actions when the state changes
         }
     }
 }
