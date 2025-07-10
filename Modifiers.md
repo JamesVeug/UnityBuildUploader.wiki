@@ -31,6 +31,9 @@ Exclude/delete files from the build by specifying a regex pattern.
   - **Recursive**: If true, folders that are not empty will be deleted - otherwise will error.
   - **Regex**: Pattern to select files. *.txt will find all .txt files.
   - **SearchAllDirectories**: If true, all directories will be searched for matching files.
+- **WhenToExclude**: If set Source then files matching the regex will not be copied. If set to Cache then files already copied will be removed.
+  - DoNotCopyFromSource
+  - DeleteFromCache
 
 ### ExcludeFoldersModifier
 Exclude/delete folders from the build by specifying a regex pattern.
@@ -39,6 +42,9 @@ Exclude/delete folders from the build by specifying a regex pattern.
   - **Recursive**: If true, folders that are not empty will be deleted - otherwise will error.
   - **Regex**: Pattern to select files. *.txt will find all .txt files.
   - **SearchAllDirectories**: If true, all directories will be searched for matching files.
+- **WhenToExclude**: If set Source then files matching the regex will not be copied. If set to Cache then files already copied will be removed.
+  - DoNotCopyFromSource
+  - DeleteFromCache
 
 ### Steam DRM
 Prevents your executable from being executed unless run from Steam by sending it to Steamworks.

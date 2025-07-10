@@ -26,6 +26,9 @@ Choose a Folder to upload
   - Absolute: Specify the full path of a file or folder.
   - PathToAssets: Specify the path starting from the projects Assets folder.
 
+### LastBuildSource
+Chooses the directory of the last build made using the Build Uploader
+
 ### URLSource
 Specify a url to download content from.
 - **File Name**: The fileName to download the contents as. eg: MyPicture.png
