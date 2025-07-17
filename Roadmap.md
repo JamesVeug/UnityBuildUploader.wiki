@@ -1,16 +1,10 @@
-A list of content lined up to be done on the Build Uploader in no specific order.
+Work done on Build Uploader is very adhoc and nothing is really defined as to what will be done and when.
 
-## TODO
-- **Convert UI to use UIToolkit** - Provide more flexibility with the UI along with more options for localization, more feedback and more.
-- **Localization** - Translate the tool to common languages and provide a public spreadsheet for easier translation.
+All tasks are listed on the [issues page](https://github.com/JamesVeug/UnitySteamBuildUploader/issues) and organized by
+- enhancements (New things that will be added or have been requested for addition)
+- bugs (Any problems in an existing the tool)
+- [milestones](https://github.com/JamesVeug/UnitySteamBuildUploader/milestones) (What release is this issue assigned for. Backlog means no ETA)
 
-Destinations:
-- **Itch.io** - Use [Butler](https://itch.io/docs/butler/) to auto upload builds to itch.io.
-- **GOG** - Use the [API](https://docs.gog.com/pb-quick-start/) to auto upload builds to GOG.
-- **Consoles** - Investigate (I don't use any consoles so requires someone that does to make one)
-
-
-## In progress
-- **Mac support** (Loosely tested - requires someone that uses it regularly)
-- **Linux support** (Loosely tested - requires someone that uses it regularly)
-- **Create Build Summary page** - Show all the recent uploads that have been done on the users local pc.
+If you feel strongly that something should be added sooner than expected
+- Comment on an existing issue with your interest and why you want it to be done sooner
+- Create an issue defining how it will help you
