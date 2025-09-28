@@ -16,9 +16,17 @@ Create a new release on a specific Github repository.
 - **Target**: Branch name or commit hash to attach to the release. eg: main
 - **ZipContents**: Each file is uploaded individually to Github as a separate download. If true, all files will be sent as a single compressed file instead.
 
+### Itchio
+Upload a file or folder for a game.
+- **Channels**: Which platforms to upload to (lower case). eg: windows,mac,linux,android.
+- **Game**: ID of the game as seen in the URL.
+- **User**: Account that owns owns the game.
+
 ### LocalPathDestination
 Copy the build to a location on your local pc.
 - **Directory**: The absolute path of the folder to copy the files to. eg: C:/MyBuilds/TodaysBuild
+
+See docs for formatting options like {version} and {time} to use in the path.
 - **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
   - Error
   - Skip
@@ -35,6 +43,8 @@ Uploads files to Steamworks
 - **Branch**: Which Branch to upload to. eg: internal-testing
 - **Depot**: Which Depot to upload to. eg: 1141031
 - **Create AppFile**: If true, a new App File is creating to upload the build to Steam.
+- **AppFile**: If Create AppFile is false then use a file with this name that will be found in the SteamSDKs path to upload a build to Steam.
 - **Create DepotFile**: If true, a new Depot File is creating to upload the build to Steam.
+- **DepotFile**: If Create DepotFile is false then use a file with this name that  will be found in the SteamSDKs path to upload a build to Steam.
 - **Upload to Steam**: If true, the build will be uploaded to Steam. Otherwise will still attempt to login. Good for testing if you can login correctly.
 

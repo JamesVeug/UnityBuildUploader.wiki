@@ -10,7 +10,19 @@ Specify what data you want to include in your upload. All Sources are executed a
   - Skip
   - Overwrite
   - **Enabled**: When on, this source will gather the content from a source and get it ready to be uploaded
-  - **Export Path**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
+  - **Sub Folder**: A sub-path in the cached directory of which this source will be saved to before being modified and uploaded. Leave empty to save to the root folder.
+
+### BuildConfigSource
+Chooses a BuildConfig to start a new build when uploading
+- **BuildConfig**: Which config to use when creating a build
+- **Clean Build**: If enabled, the build folder will be deleted before building. This ensures a fresh build but may increase build time.
+- **Override Target Platform**: If enabled, the target platform and architecture specified below will be used instead of the one in the BuildConfig
+- **Target Architecture**: The target architecture to build for. Only used if 'Override Switch Target Platform' is enabled and the target platform supports multiple architectures.
+  - x64
+  - ARM64
+  - x64ARM64
+  - x86
+- **Target Platform**: The target platform to switch to before building. Only used if 'Override Switch Target Platform' is enabled.
 
 ### FileSource
 Choose a File to upload
