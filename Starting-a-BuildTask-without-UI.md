@@ -1,6 +1,6 @@
 Want to start uploading without the UI?
 
-You can make your own UploadTask, define what the sources, modifiers and destinations are and firing it async.
+You can make your own UploadTask, define what the sources, modifiers and destinations are and fire it mostly-async.
 
 Example below to copy+paste into your project
 
@@ -65,12 +65,12 @@ public static class TestUploadTask
         });
 
         SteamUploadDestination steamDestination = new SteamUploadDestination();
-        steamDestination.SetSteamApp(123456789); // Replace with your actual Steam App ID
-        steamDestination.SetSteamDepot(10000); // Replace with your actual Steam Depot ID
+        steamDestination.SetSteamApp(123456789); // Replace it with your actual Steam App ID
+        steamDestination.AddSteamDepot(10000); // Replace it with your actual Steam Depot ID
         steamDestination.SetSteamBranch("internal"); // Upload to a branch named 'internal'
         uploadConfig.AddDestination(new UploadConfig.DestinationData()
         {
-            Enabled = true, // When true this destination will be used in the upload.
+            Enabled = true, // When true, this destination will be used in the upload.
             Destination = steamDestination // Upload to Steam
         });
         

@@ -13,4 +13,4 @@
 - Enter the git url `https://github.com/JamesVeug/UnitySteamBuildUploader.git`
 - Press `Add`
 - Unity 2020 and below
-    - Repeat above steps with but using `com.unity.sharp-zip-lib`
+    - Repeat the above steps with but using `com.unity.sharp-zip-lib`
