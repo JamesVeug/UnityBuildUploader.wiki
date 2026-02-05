@@ -1,12 +1,14 @@
 Welcome to the BuildUploader wiki!
 
-> NOTE: This WIKI is a new born baby and in time will grow to be a strong, helpful blob of information to assist your use of the Build Uploader
+> NOTE: This WIKI is a newborn baby and in time will grow to be a strong, helpful blob of information to help your use of the Build Uploader
 
 ## History
 
 The Build Uploader originally started as a small tool to download builds from Unity Cloud and upload to Steamworks (this was a VERY tedious process). 
-Once that project concluded I wanted to make this tool more generic and useful for not just myself but others. In time, it became popular, so I expanded on it and is now free and open source for anyone to use freely.
+Once that project concluded, I wanted to make this tool more generic and useful for not just myself but others. In time, it became popular, so I expanded on it and is now free and open source for anyone to use freely.
 
+After putting the Build Uploader on github and posting some links it became quite popular and it began to get a lot of change requests and bug reports to make it better over time. 
+It wasn't long before it got too hard to maintain along with a busy life so the asset store was switch to payed in v3.0.0 as a supporter version. (Contains same content as github)  
 
 ## How does it work?
 
@@ -94,3 +96,10 @@ This is executed after all upload configs have completed, and we have a success/
 eg: Send a message to discord with the result of the upload task.
 
 More: https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/Actions
+
+
+## Does it work without the UI?
+
+YES!
+
+Go here to see instructions: https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/Starting-a-BuildTask-without-UI

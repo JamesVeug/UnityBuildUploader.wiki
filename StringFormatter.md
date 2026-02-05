@@ -30,6 +30,7 @@ The following commands are available:
 - **{taskDescription}**: The description of the current task being executed.
 - **{taskFailedReasons}**: Gets the reasons why the task failed to upload all destinations.
 - **{taskProfileName}**: The name of the upload profile or task specified when creating the task.
+- **{taskStatus}**: Get a small message describing the status of the Upload Task.
 - **{time}**: The current local time in the format HH-MM-SS.
 - **{unityVersion}**: The version of Unity you are using.
 - **{uploadNumber}**: A unique number of the upload task that's getting sources and uploading them.

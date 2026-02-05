@@ -5,6 +5,8 @@ When a BuildTask executes, it will gather all the content from the Sources and c
 
 ## Sources
 Specify what data you want to include in your upload. All Sources are executed at the same time then copied to the cached folder 1 by 1.
+  - **Do Not Cache**: If enabled, all files will be saved directly to the folder for the upload task and not cached for future reference. This will speed up uploading at the cost of having to re-get the source contents every upload.
+Example: It will make a full new build every upload
   - **Duplicate Files**: When copying files over and there already being the same file, what should we do with the new file?
   - Error
   - Skip
@@ -23,6 +25,11 @@ Chooses a BuildConfig to start a new build when uploading
   - x64ARM64
   - x86
 - **Target Platform**: The target platform to switch to before building. Only used if 'Override Switch Target Platform' is enabled.
+
+### BuildProfileSource
+Chooses a BuildProfile to start a new build when uploading
+- **BuildConfig**: Which config to use when creating a build
+- **Clean Build**: If enabled, the build folder will be deleted before building. This ensures a fresh build but may increase build time.
 
 ### FileSource
 Choose a File to upload
