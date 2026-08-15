@@ -2,6 +2,11 @@
 The String Formatter is used to format strings in the build task. It supports commands that can be used to insert values into the string.
 
 The following commands are available:
+- **{appleAppName}**: The name of the App Store Connect app receiving the upload.
+- **{appleBuildId}**: The App Store Connect Build resource ID returned after a TestFlight upload completes.
+- **{appleBuildNumber}**: The CFBundleVersion (build number) of the most recent Apple upload.
+- **{appleBuildVersion}**: The CFBundleShortVersionString (marketing version) of the most recent Apple upload.
+- **{appleBundleId}**: The Bundle ID of the App Store Connect app receiving the upload.
 - **{buildArchitecture}**: Which architecture the build will be (eg x64/x84)
 - **{buildName}**: The name of the build as specified in a build config.
 - **{buildNumber}**: A unique number of the build that is produced.
@@ -13,9 +18,31 @@ The following commands are available:
 - **{date}**: The current local date in the format YYYY-MM-DD.
 - **{dateTime}**: The current local date and time in the format YYYY-MM-DD HH-MM-SS.
 - **{destLocalPath}**: The path which files will be copied to using the LocalPath destination.
+- **{dropboxAppName}**: The name of the Dropbox App used to authenticate the upload.
+- **{dropboxFolderName}**: The name of the Dropbox folder receiving the upload.
+- **{dropboxShareLink}**: The public shared link created for the most recent Dropbox upload (if enabled).
 - **{epicgamesArtifactName}**: The name of the artifact that is being uploaded to on Epic Games.
 - **{epicgamesOrganizationName}**: The name of the organization that owns the product on Epic Games that will receive the files.
 - **{epicgamesProductName}**: The name of the product that is being uploaded to on Epic Games.
+- **{gitBranch}**: The git branch the project is currently on. eg: main. Reads HEAD when the repository is in a detached head state.
+- **{gitCommit}**: The full hash of the commit the project is currently on.
+- **{gitCommitAuthor}**: The name of the author of the commit the project is currently on.
+- **{gitCommitAuthorEmail}**: The email address of the author of the commit the project is currently on.
+- **{gitCommitDate}**: The date the commit the project is currently on was authored, in the format YYYY-MM-DD.
+- **{gitCommitMessage}**: The whole message of the commit the project is currently on - both the subject and the body.
+- **{gitCommitMessageBody}**: Everything after the first line of the message of the commit the project is currently on. Empty for a single line commit message, and can span multiple lines otherwise.
+- **{gitCommitMessageSubject}**: The first line of the message of the commit the project is currently on. Always a single line.
+- **{gitCommitShort}**: The shortened hash of the commit the project is currently on. eg: 3f2a91c
+- **{gitTag}**: The most recent git tag reachable from the current commit. eg: v1.4.2. Empty when the repository has no tags.
+- **{googleChatSpaceName}**: The name of the Google Chat space receiving the message.
+- **{googleDriveAppName}**: The name of the Google App used to authenticate with Google Drive.
+- **{googleDriveFileID}**: ID of the last file that was uploaded.
+- **{googleDriveFolderName}**: The name of the Google Drive folder receiving the upload.
+- **{googleDriveWebViewURL}**: A URL to the last file that was uploaded.
+- **{googlePlayEditId}**: The Play Console edit id used by the most recent Google Play upload (already committed).
+- **{googlePlayPackageName}**: The application package name (e.g. com.example.MyGame) of the most recent Google Play upload.
+- **{googlePlayTrack}**: The release track (internal/alpha/beta/production) of the most recent Google Play upload.
+- **{googlePlayVersionCode}**: The versionCode returned by Google Play after a successful binary upload.
 - **{itchioChannelName}**: The channels/platforms that we are uploading to on Itchio.
 - **{itchioGameName}**: The name of the game that is being uploaded to on Itchio.
 - **{itchioUserName}**: The name of the user that owns the game that we want to upload the files to on Itchio.

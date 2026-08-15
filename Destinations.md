@@ -1,9 +1,24 @@
 Destinations are where you send your build after the sources have been saved locally and modified using modifiers.
 
-
 ## Destinations
 Specify where you want to upload your build. All destinations are executed at the same time.
   - **Enabled**: When on, this destination will upload all content of the source files.
+
+### Apple
+Upload an .ipa to App Store Connect / TestFlight via xcrun altool.
+- **API Key**: Which App Store Connect API Key to authenticate with.
+- **App**: Which App Store Connect app receives the upload.
+- **Build Version**: CFBundleShortVersionString to match when polling App Store Connect for the uploaded build. Defaults to {version}.
+- **Build Number**: CFBundleVersion (numeric build number) to match when polling App Store Connect for the uploaded build. Defaults to {buildNumber}.
+- **Find Build Timeout (seconds)**: How long to wait for the uploaded build to appear in App Store Connect after altool completes. Apple's processing pipeline can take several minutes; 600 (10 minutes) is the default.
+
+### DropboxDestination
+Upload to a folder on Dropbox.
+- **App**: Which Dropbox App to upload to.
+- **Folder**: Which Dropbox folder to upload to. Leave unset to upload to the root.
+- **File Name**: Name the uploaded file will appear as on Dropbox. Supports {keys} like {version}, {buildTarget} and {time}.
+- **Zip Contents**: When uploading a folder: if true, the folder is zipped and uploaded as a single file. If false, each top-level file is uploaded individually.
+- **Create Shared Link**: When true, a public shared link is created for the uploaded file and exposed via {dropboxShareLink}.
 
 ### EpicGames
 Upload an artifact to Epic Games.
@@ -27,6 +42,27 @@ Create a new release on a specific Github repository.
 - **Target**: Branch name or commit hash to attach to the release. eg: main
 - **ZipContents**: Each file is uploaded individually to Github as a separate download. If true, all files will be sent as a single compressed file instead.
 
+### GoogleDriveDestination
+Upload a build to Google Drive.
+- **App**: Which Google App to use to upload.
+- **Folder**: Which Google Drive folder to upload to. Leave unset to upload to the root of My Drive.
+- **File Name**: Name the uploaded file will appear as on Drive. Supports string formatting like {version}, {buildTarget} and {time}.
+- **Zip Contents**: When uploading a folder: if true, the folder is zipped and uploaded as a single file. If false, each top-level file is uploaded individually.
+
+### GooglePlayDestination
+Upload an Android bundle/APK to Google Play with track rolling optional.
+- **App**: Which Google App to use to upload to to (must include the androidpublisher scope).
+- **Play App**: Which Google Play application to publish to.
+- **Track**: Which release track receives the upload.
+  - Internal
+  - Alpha
+  - Beta
+  - Production
+- **Release Status**: Status of the release on the track. 'completed' rolls out immediately; 'draft' stages it for manual rollout.
+- **Release Name**: Optional release name shown in the Play Console. Supports string formatting like {version}.
+- **Release Notes**: Optional release notes (en-US). Supports string formatting like {version}.
+- **Binary File Name**: When the source is a folder, the file name to upload. eg: 'game.aab'. Leave empty to auto-detect a single .aab or .apk in the source folder.
+
 ### Itchio
 Upload a file or folder for a game.
 - **Channels**: Which platforms to upload to (lower case). eg: windows,mac,linux,android.
@@ -46,8 +82,20 @@ See docs for formatting options like {version} and {time} to use in the path.
 - **Name**: If Zip Content is true, This is the name of the zipped file.
 - **Zip Content**: If true, the content will be zipped into a single file.
 
+### Nintendo
+Uploads files to the Nintendo Developer Center
+- **Title**: Which Nintendo Title to upload to.
+- **Branch**: Which Branch / release ring to upload to. eg: internal
+- **Description Format**: Build description that appears in the Nintendo Developer Center.
+
 ### NowhereDestination
 Does not move the files anywhere. Useful for testing sources and modifiers.
+
+### PlayStation
+Uploads files to PlayStation Partners via the local PlayStation SDK publishing tool
+- **Title**: Which PlayStation Title to upload to.
+- **Branch**: Which Branch / release ring to upload to. eg: internal
+- **Description Format**: Build description that appears in PlayStation Partners.
 
 ### Steamworks
 Uploads files to Steamworks
@@ -58,4 +106,10 @@ Uploads files to Steamworks
 - **AppFile Path**: If Create AppFile is false then use a file with this name that will be found in the SteamSDKs path to upload a build to Steam.
 - **Overwrite AppFile Description**: If Create AppFile is false and this is true, the the chosen appFile will be copied and description changed to fit selected Build Uploader description.
 - **Description Format**: What description to upload to steam to appear on steamworks.
+
+### XboxUploadDestination
+Upload a game package to Microsoft Partner Center via the Store Submission API.
+- **App**: The Xbox app entry whose credentials will be used for this submission.
+- **WaitForCertification**: Wait for a submission status after committing and log the result. Adds extra time but confirms the submission was accepted.
+- **RemoveFailedPendingSubmission**: Delete the current pending submission if there is one before creating a new submission. Checks on xbox if there is a pending submission and deletes it before we start a new submission.
 

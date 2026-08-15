@@ -2,7 +2,6 @@ Sources are a way for you to choose what you want the Build Uploader to upload.
 
 When a BuildTask executes, it will gather all the content from the Sources and copy them to a temporary location. (ie: Unity's persistent data path)
 
-
 ## Sources
 Specify what data you want to include in your upload. All Sources are executed at the same time then copied to the cached folder 1 by 1.
   - **Do Not Cache**: If enabled, all files will be saved directly to the folder for the upload task and not cached for future reference. This will speed up uploading at the cost of having to re-get the source contents every upload.
