@@ -50,6 +50,7 @@ The following commands are available:
 - **{persistentDataPath}**: The path of the Persistent Data folder
 - **{productName}**: The name of your product as specified in Player Settings.
 - **{projectPath}**: The path of your Unity Project contains the Assets folder.
+- **{rootPath}**: The path every other path can start from as specified in Preferences. eg: C:/SomeFolder/Builds/{version}
 - **{scriptingBackend}**: The scripting backend for the next build as defined in Player Settings.
 - **{steamAppName}**: The name of the app that is being uploaded to on Steamworks.
 - **{steamBranchName}**: The name of the branch that we are uploading to on Steamworks.

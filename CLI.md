@@ -8,6 +8,7 @@ Run Build Uploader operations from a terminal, a CI job or an AI agent.
 ## Commands
 ```
 unity command build_uploader --<argument> <value>
+unity command build_uploader --<argument> <value1>,<value2>
 ```
 
 ### Arguments

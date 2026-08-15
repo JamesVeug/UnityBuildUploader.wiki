@@ -36,6 +36,7 @@ Choose a File to upload
 - **Path Type**: Specify which directory to select the content from.
   - Absolute: Specify the full path of a file or folder.
   - PathToAssets: Specify the path starting from the projects Assets folder.
+  - RelativeToRootPath: Specify the path starting from the Root Path set in Preferences.
 
 ### FolderSource
 Choose a Folder to upload
@@ -43,6 +44,7 @@ Choose a Folder to upload
 - **Path Type**: Specify which directory to select the content from.
   - Absolute: Specify the full path of a file or folder.
   - PathToAssets: Specify the path starting from the projects Assets folder.
+  - RelativeToRootPath: Specify the path starting from the Root Path set in Preferences.
 
 ### LastBuildSource
 Chooses the directory of the last build made using the Build Uploader

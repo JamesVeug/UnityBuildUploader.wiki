@@ -54,6 +54,25 @@
 - Enter the DevOps API Key
     - This is found in `DevOps->Settings->API Key`
 
+### Other Services
+
+The sections above cover the services documented on this page. Every other service has its own setup page - you only need the ones you'll actually use.
+
+| Service | What it gives you | Setup |
+| --- | --- | --- |
+| Slack | Post/edit a message in a Slack channel | [How to Setup Slack](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Slack) |
+| Discord | Post a message in a Discord channel | [How to Setup Discord](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Discord) |
+| Git | Tag the commit a build was made from | [How to Setup Git](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Git) |
+| Google | Upload to Google Drive or Google Play, post to Google Chat | [How to Setup Google](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Google) |
+| Dropbox | Upload to a Dropbox folder, with an optional share link | [How to Setup Dropbox](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Dropbox) |
+| Email | Send an email when a build uploads | [How to Setup Email](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Email) |
+| Apple | Upload to TestFlight and add builds to beta groups | [How to Setup Apple](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Apple) |
+| Xbox | Upload to Microsoft Partner Center | [How to Setup Xbox](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Xbox) |
+| Nintendo | Upload to the Nintendo Developer Center | [How to Setup Nintendo](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Nintendo) |
+| PlayStation | Upload to PlayStation Partners | [How to Setup PlayStation](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-PlayStation) |
+
+> !NOTE: Google, Dropbox, Email, Apple, Xbox, Nintendo and PlayStation are currently marked **Experimental**. They work, but expect rough edges.
+
 ## 2. Setup Project Settings: `Edit->ProjectSettings->Build Uploader`
 
 <a href="https://imgur.com/QxMZ09b"><img src="https://imgur.com/QxMZ09b.png" alt="Screenshot-2025-01-03-212949" border="0"></a>
@@ -97,6 +116,7 @@
 - Press `New Upload Config` to create an Upload Config
 - Choose where your build will come from (AKA: Source)
     - Choose `Build Config` if you want to create a new build to upload
+    - Choose `BuildProfile` if you want to build using one of Unity's own Build Profile assets instead (Unity 6000.0+)
     - Choose `Folder` if you want to upload a specific folder
     - Choose `File` if you want to upload a single file
     - Choose `UnityCloud` if you want to Upload a build from Unity Cloud
@@ -136,6 +156,27 @@
           - Choose Zip contents (If true the contents will be zipped before uploading)
       - Choose `Nowhere` to test retrieving your Build and modifying it without uploading it anywhere
           - You can view where the modified build is in the Cache folder go going to `Edit->Preferences->Build Uploader`
+      - Choose `Google Drive` to upload to a folder on Google Drive - see [How to Setup Google](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Google)
+      - Choose `Google Play` to publish an Android build to Google Play - see [How to Setup Google](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Google)
+      - Choose `Dropbox` to upload to a folder on Dropbox - see [How to Setup Dropbox](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Dropbox)
+      - Choose `Apple TestFlight` to upload an .ipa to App Store Connect - see [How to Setup Apple](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Apple)
+      - Choose `Xbox` to upload to Microsoft Partner Center - see [How to Setup Xbox](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Xbox)
+      - Choose `Nintendo` to upload to the Nintendo Developer Center - see [How to Setup Nintendo](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Nintendo)
+      - Choose `PlayStation` to upload to PlayStation Partners - see [How to Setup PlayStation](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-PlayStation)
+- Optional: Choose what happens around the upload (AKA: Actions)
+    - Expand the Upload Config with the drop down to see advanced options
+    - Actions don't change the build - they do something alongside the upload, like posting a message or tagging your commit
+    - Add an action, then set the two dropdowns that control when it runs:
+        - `Triggers` - what fires it. `OnTaskStarted`, `AfterEachStepCompletes`, `OnTaskFinished` or `Never`
+        - `When To Execute` - the condition it must meet. `Always`, `IfSuccessful`, `IfFailed` or `Never`
+        - eg: `OnTaskFinished` + `IfFailed` only runs when a build breaks
+    - Choose `Slack Send Message` / `Slack Update Message` to post (and later edit) a message in Slack - see [How to Setup Slack](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Slack)
+    - Choose `Discord Message Channel` to post a message in Discord - see [How to Setup Discord](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Discord)
+    - Choose `Google Chat Send Message` to post a message in a Google Chat space - see [How to Setup Google](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Google)
+    - Choose `Email Send Mail` to send an email - see [How to Setup Email](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Email)
+    - Choose `Git Tag Commit` to tag the commit this build was made from - see [How to Setup Git](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Git)
+    - Choose `Apple Add To TestFlight Group` to add an uploaded build to your TestFlight beta groups - see [How to Setup Apple](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Apple)
+    - Choose `Nintendo Notify` to notify your team about a Nintendo upload - see [How to Setup Nintendo](https://github.com/JamesVeug/UnitySteamBuildUploader/wiki/How-to-Setup-Nintendo)
 - By default Project Settings will auto save to `<YourProjectPath>/BuildUploader`Configs.json
     - If using versioning control this folder can be committed to share configs with your team
 
