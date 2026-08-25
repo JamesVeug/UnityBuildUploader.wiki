@@ -60,7 +60,7 @@ Specify a url to download content from.
   - POST
   - PUT
   - DELETE
-- **URL**: The URL to download from: eg: https://github.com/JamesVeug/UnitySteamBuildUploader/raw/refs/heads/main/LargeIcon.png
+- **URL**: The URL to download from: eg: https://github.com/JamesVeug/UnityBuildUploader/raw/refs/heads/main/LargeIcon.png
 
 ### UnityCloudSource
 Downloads a zipped build from Unity Cloud

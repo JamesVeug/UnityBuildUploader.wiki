@@ -4,7 +4,6 @@ Run Build Uploader operations from a terminal, a CI job or an AI agent.
 
 **The Unity CLI** drives an Editor that is *already open*, which makes it the one to use while you are working - and the one an agent should reach for. It requires Unity's [Pipeline package](https://github.com/Unity-Technologies/com.unity.pipeline) (`com.unity.pipeline`), which exposes the running Editor over a local HTTP server: install the `unity` CLI, run `unity pipeline install` in your project, then open it in the Editor. The package is completely optional - if it is not installed the `build_uploader` command simply is not registered and nothing else changes.
 
-
 ## Commands
 ```
 unity command build_uploader --<argument> <value>
